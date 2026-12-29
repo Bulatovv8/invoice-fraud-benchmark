@@ -1,0 +1,16 @@
+[project]
+name = "invoice-fraud-benchmark"
+version = "0.1.0"
+description = "Synthetic Kazakhstan supplier invoices with ground truth for evaluating pre-payment fraud checks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Artur Bulatov" }]
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["ifb"]
